@@ -1,3 +1,3 @@
 Welcome to the trueseeing wiki!
 
-Velocity: 31 (~2.1.1)
+Velocity: 147 (~2.1.2)
